@@ -17,7 +17,11 @@
   },
   "scripts": {
     "start": "react-scripts start",
+<<<<<<< HEAD
     "build": "CI =false react-scripts build",
+=======
+   "build": "CI =false react-scripts build",
+>>>>>>> 37c9024c41dccc8861725dfe72102f7626c87ca7
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
